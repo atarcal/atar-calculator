@@ -1,0 +1,5 @@
+{
+  "note": "Sample structure only. Live data and full calculator: https://atarcal.com",
+  "states": ["NSW HSC", "VIC VCE", "QLD QCE", "SA/NT SACE", "WA WACE"],
+  "example": { "subject": "Mathematical Methods", "rawScore": 35, "scaledScore": 42 }
+}
